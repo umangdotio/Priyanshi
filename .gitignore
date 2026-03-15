@@ -1,0 +1,7 @@
+node_modules
+.env
+preetierc.config.js
+eslint.config.js
+.vscode
+dist
+prettier.config.js

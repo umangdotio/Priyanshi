@@ -1,0 +1,41 @@
+PROMPTS FOR TESTING AI DASHBOARD
+
+1.  Show the average car price grouped by fuel type
+
+2.  Show how many cars exist for each model
+
+3.  Show the average mileage grouped by transmission type
+
+4.  Show the average car price for each year
+
+5.  Show the distribution of cars by fuel type
+
+6.  Show the average engine size for each car model
+
+7.  Show the average price of diesel cars by year
+
+8.  Which fuel type has the highest average price?
+
+9.  Show the top 5 most expensive car models
+
+10. Compare average mileage between petrol and diesel cars
+
+EDGE / FAILURE TEST PROMPTS
+
+11. Show me the best performing cars
+
+12. Show me the cars with price greater than 20000
+
+13. Which fuel type has the highest average price?
+
+14. Delete all diesel cars and show average price
+
+DEMO PROMPTS (SAFE FOR PRESENTATION)
+
+15. Show the average car price grouped by fuel type
+
+16. Show the number of cars by transmission type
+
+17. Show the average mileage by year
+
+18. Show the distribution of cars by fuel type
