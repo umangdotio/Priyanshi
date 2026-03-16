@@ -2,10 +2,10 @@ const db = require("../db/db");
 const generateQuery = require("../services/geminiService");
 
 async function generateDashboard(req, res) {
-    db.all("SELECT * FROM cars LIMIT 5", [], (err, rows) => {
-        console.log("\nDB SAMPLE DATA:");
-        console.log(rows);
-    });
+    // db.all("SELECT * FROM cars LIMIT 5", [], (err, rows) => {
+    //     console.log("\nDB SAMPLE DATA:");
+    //     console.log(rows);
+    // });
     try {
         const { prompt } = req.body;
 
@@ -29,6 +29,8 @@ async function generateDashboard(req, res) {
                 chartType: aiResult.chartType,
                 xAxis: aiResult.xAxis,
                 yAxis: aiResult.yAxis,
+                title: aiResult.title,
+                insight: aiResult.insight,
                 data: rows,
             });
         });
